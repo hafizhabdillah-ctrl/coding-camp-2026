@@ -1,0 +1,204 @@
+* {
+  box-sizing: border-box;
+}
+ 
+main {
+  padding: 20px;
+  display: flex;
+  gap: 1.5rem;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.topbar {
+  text-align: center;
+  font-size: 16px;
+  color: white;
+  background-color: rgb(36, 190, 36);
+  padding: 10px;
+}
+
+/* daerah nav */
+nav {
+  background-color: rgb(5, 182, 5);
+  padding: 5px;
+}
+
+nav a {
+  font-size: 18px;
+  font-weight: 400;
+  text-decoration: none;
+  color: white;
+}
+
+nav a:hover {
+  font-weight: bold;
+}
+
+nav ul {
+  padding-inline: 4rem;
+  display: flex;
+  gap: 2rem;
+  text-decoration: none;
+  list-style-type: none;
+}
+
+.navtopbar {
+  position: sticky;
+  top: 0;
+}
+
+.navfooter {
+  display: flex;
+  justify-content: center;
+  background-color: #0b8115;
+  gap: 2rem;
+  display: inline;
+
+}
+
+/* daerah ul */
+.ulfooter {
+  list-style-type: none;
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  padding: 12px;
+}
+
+.ulaside {
+  display: flex;
+  padding: 1px;
+  background-color: white;
+  flex-direction: column; 
+  gap: 2rem;
+  list-style-type: none;
+  font-weight: bold;
+}
+
+.ulaside a {
+  text-decoration: none;
+  color: black;
+}
+
+.ulaside a:hover {
+  color: grey;
+}
+
+/* ---- */
+
+.subjudul {
+  color: green;
+}
+
+.divgambar {
+  display: flex;
+  justify-content: center; 
+}
+
+.gambarmakna {
+  width: 100%;
+  max-height: 300px;
+  max-width: 200px;
+  object-fit: cover;
+  object-position: center;
+  align-content: center;
+}
+
+.gambarsejarah {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.gambarvisi {
+  width: 100%;
+  max-width: 300px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.gambarmisi {
+  width: 100%;
+  max-width: 300px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.gambarfasilitas {
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.perpus {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.rusunawa {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  object-position: center;
+}
+
+footer {
+  padding: 16px;
+  color: white;
+  background-color: #0b8115;
+  text-align: center;
+  font-weight: bold;
+}
+ 
+.profile header {
+  text-align: center;
+}
+
+.card {
+  box-shadow: 0 4px 8px 4px rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+  padding: 20px;
+}
+
+aside {
+  flex: 1;
+}
+
+header {
+  display: inline;
+}
+
+#content {
+  flex: 4;
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 1rem 2rem;
+}
+
+@media screen and (max-width: 1200px) {
+  main {
+    flex-flow: column nowrap;
+  }
+ 
+  main aside {
+    align-self: center;
+  }
+}
+ 
+@media screen and (max-width: 768px) {
+  nav ul {
+    justify-content: center;
+  }
+ 
+  main aside {
+    align-self: stretch;
+  }
+}
