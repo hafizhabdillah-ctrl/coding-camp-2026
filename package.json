@@ -1,0 +1,26 @@
+{
+  "name": "submission",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "newman run bookshelf-api-test.postman_collection.json --environment bookshelf-api-test.postman_environment.json",
+    "lint": "eslint ./"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "nanoid": "^5.1.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.1.0",
+    "eslint-config-dicodingacademy": "^0.9.5",
+    "globals": "^17.4.0"
+  }
+}
